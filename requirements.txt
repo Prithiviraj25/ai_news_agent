@@ -1,0 +1,5 @@
+scrapling[fetchers]==0.4.7
+feedparser==6.0.12
+groq==1.2.0
+python-dotenv==1.2.2
+twilio==9.10.5
